@@ -1,0 +1,17 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#head1{
+    width: fit-content;
+    display: inline;
+    border: 2px solid black;
+}
+#labelSurname{
+    width: fit-content;
+    text-align: center; 
+    border: 2px solid black;
+}
+#blend-btn{
+    background-color: rgb(74, 194, 74);
+    color: white;
+}

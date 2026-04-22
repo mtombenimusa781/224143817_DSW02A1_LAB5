@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: white;
+    text-align: center;
+}
+#heading1{
+    border: 2px solid black;
+    display: inline-block;
+}
+#question{
+    border: 2px solid black;
+    width: fit-content;
+    margin: auto;
+    font-weight: bold;
+}
+#car-info{
+    border: 2px solid black;
+    width: fit-content;
+    margin: auto;
+}
+#carDetails{
+    border: 2px solid black;
+    width: fit-content;
+    margin: auto;
+
+}
+
+button{
+    cursor: pointer;
+}
+button:hover{
+    background-color: green;
+}
